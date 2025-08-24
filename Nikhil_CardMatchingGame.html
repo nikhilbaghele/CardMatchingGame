@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Matching Game</title>
+    <link rel="stylesheet" href="Nikhil_CardMatchingGame.css">
+</head>
+<body>
+    <h1>Card Matching Game</h1>
+    <div class="input-container">
+        <label for="cardCount">Enter number of cards (even, 4–100):</label>
+        <input type="number" id="cardCount" min="4" max="100" step="2">
+        <button id="startBtn">Start Game</button>
+    </div>
+    <p id="message"></p>
+    <div id="gameBoard" class="game-board"></div>
+    <button id="restartBtn" style="display:none;">Restart</button>
+
+    <script src="Nikhil_CardMatchingGame.js"></script>
+</body>
+</html>
